@@ -9,9 +9,170 @@
 </head>
 <header>
   <h1>🚀 My Mini App For Analysis Employees Attendaces</h1>
-  <p>A lightweight tool i maked it when was i need to analysis more than 80 employee attendance recordes from ZkBioTime</p>
+  <p>A lightweight tool i maked it when was i need to analysis more than 80 employee attendance recordes from ZkBioTime
+  </p>
   <!-- <a class="btn" href="app/MyMiniApp.zip" download>⬇ Download Now</a> -->
 </header>
+<style>
+  body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f9fafb;
+    color: #333;
+  }
+
+  header {
+    background: linear-gradient(135deg, #8e44ad, #3b82f6);
+    color: white;
+    padding: 3rem 1rem;
+    text-align: center;
+    border-radius: 0 0 2rem 2rem;
+  }
+
+  header h1 {
+    font-size: 2.8rem;
+    margin: 0;
+  }
+
+  header p {
+    font-size: 1.2rem;
+    margin-top: 0.5rem;
+  }
+
+  .btn {
+    display: inline-block;
+    margin-top: 1.5rem;
+    background: white;
+    color: #4f46e5;
+    padding: 0.8rem 1.5rem;
+    border-radius: 2rem;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.2s;
+  }
+
+  .btn:hover {
+    background: #e0e7ff;
+  }
+
+  main {
+    max-width: 900px;
+    margin: auto;
+    padding: 2rem 1rem;
+    text-align: center;
+  }
+
+  h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+
+  .gallery {
+    overflow: hidden;
+    width: 100%;
+    background: #f9fafb;
+    border-radius: 12px;
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.05);
+    padding: 1rem 0;
+    white-space: nowrap;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .gallery-track {
+    display: inline-block;
+    animation: scroll 30s linear infinite;
+
+    /* Prevent the track from collapsing */
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .gallery img {
+    height: 200px;
+    border-radius: 10px;
+    flex-shrink: 0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  @keyframes scroll {
+    from {
+      transform: translateX(0);
+    }
+
+    to {
+      transform: translateX(-100%);
+    }
+  }
+
+
+
+  .content {
+    display: flex;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1rem;
+    margin-top: 2rem;
+  }
+
+  .Gifs {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-top: 1.5rem;
+  }
+
+  .Gifs .content {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+  }
+
+  .Gifs .content img {
+    max-width: 350px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+  }
+
+  .Gifs .content img:hover {
+    transform: scale(1.02);
+  }
+
+  .Gifs .text {
+    flex: 1;
+    text-align: left;
+    color: #444;
+    font-size: 1rem;
+    line-height: 1.6;
+    font-weight: 500;
+    font-family: "Segoe UI", Arial, sans-serif;
+    padding: 0.8rem 1rem;
+    border-left: 4px solid #8e44ad;
+    /* accent line */
+    background: #f9f6fb;
+    border-radius: 6px;
+  }
+
+
+  footer {
+    margin-top: 3rem;
+    padding: 1.5rem;
+    background: #f3f4f6;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #555;
+  }
+
+  .social a {
+    margin: 0 0.5rem;
+    text-decoration: none;
+    color: #4f46e5;
+    font-weight: bold;
+  }
+</style>
 <main>
   <h2>📸 Screenshots</h2>
   <div class="gallery">
@@ -38,7 +199,8 @@
       </p>
     </div>
     <div class="content">
-      <p class="text">📌 Here we can manage the times of start shift and times for break and end shifts and other settings.
+      <p class="text">📌 Here we can manage the times of start shift and times for break and end shifts and other
+        settings.
       </p>
       <img src="gifs/Alesnad.attendance_ZWkJSDHaW4.gif" alt="gif 2">
     </div>
